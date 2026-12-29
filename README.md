@@ -29,6 +29,15 @@ I also write a lot of software. Most of it ends up here.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### [Mobile Runner](https://github.com/nassim-arifette/mobile-runner)
+Run Android emulators and iPhone simulators side by side in your browser. Compare each test step across devices, or let an AI agent drive a phone and take over when you need to.
+<br/>`Rust` `MCP` · [demo](https://github.com/nassim-arifette/mobile-runner/blob/main/assets/demo/mobile-runner-showcase.gif) · [releases](https://github.com/nassim-arifette/mobile-runner/releases)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [JevGrep](https://github.com/nassim-arifette/jevgrep) &nbsp;![stars](https://img.shields.io/github/stars/nassim-arifette/jevgrep?style=flat-square&color=125A80)
