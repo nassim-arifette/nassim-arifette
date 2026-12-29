@@ -31,7 +31,7 @@ I also write a lot of software. Most of it ends up here.
 <tr>
 <td colspan="2" valign="top">
 
-#### [Mobile Runner](https://github.com/nassim-arifette/mobile-runner)
+#### [Mobile Runner](https://github.com/nassim-arifette/mobile-runner) &nbsp;![stars](https://img.shields.io/github/stars/nassim-arifette/mobile-runner?style=flat-square&color=125A80)
 Run Android emulators and iPhone simulators side by side in your browser. Compare each test step across devices, or let an AI agent drive a phone and take over when you need to.
 <br/>`Rust` `MCP` · [demo](https://github.com/nassim-arifette/mobile-runner/blob/main/assets/demo/mobile-runner-showcase.gif) · [releases](https://github.com/nassim-arifette/mobile-runner/releases)
 
